@@ -139,3 +139,6 @@ P_nodelay = ct.tf(num_norm, den_norm, dt)
 print(P_nodelay)
 print("Poles [Hz]:", np.abs(ct.poles(P_nodelay)) / (2 * np.pi))
 print("DC Gain:", np.real(ct.dcgain(P_nodelay)))
+
+ct.bode_plot(P_nodelay)
+plt.show()
