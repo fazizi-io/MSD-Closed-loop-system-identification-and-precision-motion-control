@@ -1,4 +1,3 @@
-# %% Load data (run once!)
 import numpy as np
 import scipy.io
 import matplotlib.pyplot as plt
@@ -11,7 +10,6 @@ Ts = 30e-6
 fs = 1.0 / Ts
 t = np.arange(len(y)) * Ts
 
-# %% Plot (re-run just this cell in milliseconds)
 fig, ax = plt.subplots(4, 1, figsize=(10, 8), sharex=True)
 
 ax[0].plot(t, r, color="tab:blue")
